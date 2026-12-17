@@ -44,7 +44,9 @@
 
 <div align="center">
 
-*Demo project: products, prices and ratings are made up.*
+*<img width="1868" height="886" alt="image" src="https://github.com/user-attachments/assets/ff4a0aad-30e8-484c-98a7-94481f3efcdc" />
+<img width="1892" height="891" alt="image" src="https://github.com/user-attachments/assets/f2cfeed9-efdd-417a-930a-3ddc833ca7dd" />
+*
 
 ⭐ **Like it? Give the repo a star!**
 
