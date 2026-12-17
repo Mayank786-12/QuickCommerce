@@ -10,6 +10,7 @@ from . import catalog, llm
 load_dotenv()
 app = FastAPI(title="QuickCommerce AI")
 app.add_middleware(CORSMiddleware, allow_origins=os.getenv("CORS_ORIGINS", "http://localhost:5173").split(","),
+                                      allow_origin_regex=r"https://quickcommerce-(seven|[a-z0-9-]+-mayank786-12s-projects)\.vercel\.app",
                    allow_methods=["*"], allow_headers=["*"])
 
 class Message(BaseModel):
